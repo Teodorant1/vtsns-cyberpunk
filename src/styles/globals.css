@@ -15,7 +15,8 @@
   animation: glitch 1s linear infinite;
 }
 
-
+.paloki {
+font-weight: 900;}
 
 .scanline {
   position: fixed;
