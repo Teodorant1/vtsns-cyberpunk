@@ -6,44 +6,7 @@
     --radius: 0.5rem;
   }
 }
-@keyframes glitch {
-  0% {
-    text-shadow: 
-       0.15em  0.05em 0 rgba(255, 0, 0, 0.75),
-      -0.15em -0.05em 0 rgba(0, 255, 0, 0.75),
-      -0.05em  0.15em 0 rgba(0, 0, 255, 0.75);
-  }
-  20% {
-    text-shadow: 
-      -0.15em -0.05em 0 rgba(255, 0, 0, 0.75),
-       0.15em  0.05em 0 rgba(0, 255, 0, 0.75),
-       0.05em -0.15em 0 rgba(0, 0, 255, 0.75);
-  }
-  40% {
-    text-shadow: 
-       0.10em -0.15em 0 rgba(255, 0, 0, 0.75),
-      -0.10em  0.15em 0 rgba(0, 255, 0, 0.75),
-       0.15em  0.10em 0 rgba(0, 0, 255, 0.75);
-  }
-  60% {
-    text-shadow: 
-       0.15em  0.10em 0 rgba(255, 0, 0, 0.75),
-      -0.15em -0.10em 0 rgba(0, 255, 0, 0.75),
-      -0.10em -0.15em 0 rgba(0, 0, 255, 0.75);
-  }
-  80% {
-    text-shadow: 
-      -0.10em  0.15em 0 rgba(255, 0, 0, 0.75),
-       0.15em -0.10em 0 rgba(0, 255, 0, 0.75),
-       0.10em  0.15em 0 rgba(0, 0, 255, 0.75);
-  }
-  100% {
-    text-shadow: 
-       0.15em  0.05em 0 rgba(255, 0, 0, 0.75),
-      -0.15em -0.05em 0 rgba(0, 255, 0, 0.75),
-      -0.05em  0.15em 0 rgba(0, 0, 255, 0.75);
-  }
-}
+
 
 .glitch-text {
   animation: glitch 500ms linear infinite;
@@ -52,14 +15,7 @@
   animation: glitch 1s linear infinite;
 }
 
-@keyframes scanline {
-  0% {
-    transform: translateY(-100%);
-  }
-  100% {
-    transform: translateY(100%);
-  }
-}
+
 
 .scanline {
   position: fixed;
